@@ -1,0 +1,40 @@
+{
+  "name": "@local/dsh-account-keeper",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "Account keeper: keep platform logins alive and check daily free quotas in one place. A Settings page (账号保活) shows every video, reading and AI platform with status, last check-in, keep-alive heartbeat and cookie binding; login credentials stay on this machine and never enter the knowledge base.",
+  "icon": "./icon.svg",
+  "main": "src/index.js",
+  "exports": {
+    ".": {
+      "default": "./src/index.js"
+    },
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "src",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "docs"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  }
+}

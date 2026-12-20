@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Account keeper",
+    "description": "One place in Settings for video and reading/writing platform accounts: login status, keep-alive heartbeats and quick links. Cookies stay on this machine.",
+    "detail": "docs/DETAIL.md"
+  }
+}

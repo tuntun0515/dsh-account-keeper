@@ -1,0 +1,9 @@
+- insert:
+    - id: dsh-account-keeper
+      name: '@local/dsh-account-keeper'
+      config:
+        enabled: true
+        dataDir: 'E:\快点阅读\插件数据\dsh-account-keeper'
+        routePath: '/api/account-keeper'
+        autoKeepAlive: true
+        intervalHours: 12
